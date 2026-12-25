@@ -1,0 +1,141 @@
+/* Kiểu cho trang Tất Sọc Vui */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Nunito, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #22252e;
+  background-color: #fafafa;
+}
+
+h1,
+h2,
+h3 {
+  color: #29335c;
+}
+
+/* Phần đầu trang: logo, menu, tìm kiếm và giỏ hàng trên một hàng */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 24px;
+  border-bottom: 3px solid #29335c;
+  background-color: #ffffff;
+}
+
+.logo {
+  width: 150px;
+  height: auto;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  font-weight: 700;
+  text-decoration: none;
+  color: #29335c;
+}
+
+.shop-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Ô tìm kiếm vừa màn hình nhỏ */
+.search-form input {
+  width: 220px;
+  padding: 8px 12px;
+  border: 1px solid #b8bccc;
+  border-radius: 8px;
+}
+
+.cart-link {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #22252e;
+  background-color: #f3a712;
+}
+
+main {
+  padding: 24px;
+}
+
+/* Lưới sản phẩm */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.product-card {
+  flex: 1 1 220px;
+  padding: 16px;
+  border: 1px solid #dfe1ea;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+}
+
+.product-name {
+  margin: 8px 0 4px;
+  font-size: 1.125rem;
+}
+
+.product-price {
+  margin: 0;
+  font-weight: 700;
+  color: #b5401e;
+}
+
+.site-footer {
+  padding: 32px 24px;
+  color: #ffffff;
+  background-color: #29335c;
+}
+
+.site-footer h2 {
+  font-size: 1.125rem;
+  color: #ffffff;
+}
+
+.site-footer a {
+  color: #f3a712;
+}
+
+/* Chân trang: bốn cột co giãn bằng Flexbox */
+.footer-columns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-col {
+  flex: 1 1 160px;
+}
